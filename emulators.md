@@ -7,9 +7,7 @@ Några guider för installation av emulatorer:
 
 
 Nedan listas ett antal emulatorer för diverse plattorformar.
-Mer info finns på [raspberrypi.org/forums](https://www.raspberrypi.org/forums/viewtopic.php?t=54357)  
-
-Dessa är s.k 'PRE COMPILED BINARIES', vilket innebär att de kan installeras direkt utan kompilering.  
+Mer info finns på [raspberrypi.org/forums](https://www.raspberrypi.org/forums/viewtopic.php?t=54357). Dessa är s.k 'PRE COMPILED BINARIES', vilket innebär att de kan installeras direkt utan kompilering.  
 
 Fceux - Nintendo Famicom/NES 
 Andrey (Unreal Speccy Portable, Atari800) has ported an optimised version of Fceux. All criteria considered it is currently the best emulator for the system on the Raspberry Pi. 
@@ -20,11 +18,11 @@ Pudding has ported an optimised version of Final Burn Alpha. All criteria consid
 
 Homepage - https://code.google.com/p/pifba/
 
-MAME4ALL-Pi - Arcade
+**MAME4ALL-Pi - Arcade**
 Pudding has ported an optimised version of MAME4ALL. All criteria considered it is currently the best version of MAME on the Raspberry Pi. 
 Homepage - https://code.google.com/p/mame4all-pi/
 
-PiSNES - Nintendo Super Famicom/SNES
+**PiSNES - Nintendo Super Famicom/SNES**
 Pudding has ported an optimised version of Snes9x. All criteria considered it is currently the best emulator for the system on the Raspberry Pi. 
 Homepage - http://code.google.com/p/pisnes/
 
