@@ -6,8 +6,9 @@
 
 
 Nedan listas ett antal emulatorer för diverse plattorformar.
-Mer info finns på [raspberrypi.org/forums](https://www.raspberrypi.org/forums/viewtopic.php?t=54357)
-PRE COMPILED BINARIES - Ready to run Executables
+Mer info finns på [raspberrypi.org/forums](https://www.raspberrypi.org/forums/viewtopic.php?t=54357)  
+
+Dessa är s.k 'PRE COMPILED BINARIES', vilket innebär att de kan installeras direkt utan kompilering.  
 
 Fceux - Nintendo Famicom/NES 
 Andrey (Unreal Speccy Portable, Atari800) has ported an optimised version of Fceux. All criteria considered it is currently the best emulator for the system on the Raspberry Pi. 
