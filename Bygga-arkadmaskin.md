@@ -1,4 +1,4 @@
-Resurser för att bygga en arkadmaskin med RPI.
+Här finner du resurser för att bygga en arkadmaskin med RPI.
 <br>
 För att kunna spela spel på en RPI krävs (förutom en RPI);
 + en <b>emulator</b> (se länk till höger), exempelvis för Commodore 64 eller Amiga, för att kunna spela spelen. Alternativt skapar/kodar man ett eget spel.
