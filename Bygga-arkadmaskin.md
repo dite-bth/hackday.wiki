@@ -11,8 +11,13 @@ För att kunna spela spel på en RPI krävs (förutom en RPI);
 
 
 
+
 Nedan hittar du resurser vad gäller att bygga en arkadmaskin:  
 
 <b>HowTo - bygga en arkadmaskin</b>
 + [spelbloggen.se](http://spelbloggen.se/bygg-arkadspel/) ett projekt att bygga en arkadmaskin. Här finns ritningar att bygga efter. Alla pratar svenska.
 + [www.retrobuiltgames.com](http://www.retrobuiltgames.com/the-build-page/porta-pi-arcade-kit/) - Porta kir, table top. Ink videos.
++ [instructables](http://www.instructables.com/id/Build-your-own-Mini-Arcade-Cabinet-with-Raspberry-/) - en liten guide till att bygga ett Mini-arcade (table top) från instructables.
++ [makeuseof](http://www.makeuseof.com/tag/7-fantastic-retropie-game-stations-can-build-weekend/) - olika applikationer
++ [www.hwhardsoft.de](http://www.hwhardsoft.de/english/projects/raspberry-pi-mini-cab/) - bygg en mini arcade
++ [www.iliketomakestuff.com](http://www.iliketomakestuff.com/raspberry-pi-arcade-part-1/) - ytterligare en guide till en mindre maskin
