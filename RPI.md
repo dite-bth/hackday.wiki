@@ -7,3 +7,11 @@ Där finns all information om RPI, bl a tutorials samt olika projekt man kan gö
 
 <br>
 RPI på Github -> [RPI Github repo](https://github.com/raspberrypi)
+
+
+
++ [pimylifeup](http://pimylifeup.com/) - Tutorials och HowTo's för att komma igång med RPI. Många olika guider för olika ändamål med RPI.
++ [theraspberrypiguy](http://www.theraspberrypiguy.com/tutorials/) - diverse tutorials (video) med exempelvis WiFi, Minecraft server etc
++ [sparkfun](https://learn.sparkfun.com/tutorials/tags/raspberry-pi) - diverse komma igång tutorials samt projekt
++ [treehugger](http://www.treehugger.com/gadgets/raspberry-pi-youtube.html) - några tutorials, bl a hur man kommer igång med WiFi.
++ 
