@@ -1,6 +1,6 @@
 <b>[hackday #1](https://github.com/dite-bth/hackday/wiki/hackday-%231---arkadmaskin-med-RPI)</b>
 
 + [Info om RPI](https://github.com/dite-bth/hackday/wiki/RPI)
-+ RPI och arkadspel
++ RPI + arkademachine == true
 
 <b>hackday #2 - kommer snart!</b>
