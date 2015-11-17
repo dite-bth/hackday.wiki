@@ -1,12 +1,12 @@
 Resurser för att bygga en arkadmaskin med RPI.
 <br>
 För att kunna spela spel på en RPI krävs (förutom en RPI);
-+ en emulator, exempelvis för Commodore 64 eller Amiga, för att kunna spela spelen. Alternativt skapar/kodar man ett eget spel.
-+ spel för en specifik emulator.
-+ byggmaterial  
-  > exempelvis mdf, osb, spånskivor eller annat material för väggarna. Färg, reglar, skruv, lim +  en massa annat.  
-  > Se nedan bland resurserna.
-+ Ytterligare hårdvara i form av joystick, knappar/buttons, teensyboard eller liknande för att koppla ihop joystick och knappar.  
++ en <b>emulator</b>, exempelvis för Commodore 64 eller Amiga, för att kunna spela spelen. Alternativt skapar/kodar man ett eget spel.
++ <b>spel</b> för en specifik emulator.
++ <b>byggmaterial</b>  
+  exempelvis mdf, osb, spånskivor eller annat material för väggarna. Färg, reglar, skruv, lim +  en massa annat.  
+  Se nedan bland resurserna.
++ Ytterligare hårdvara i form av <b>joystick</b>, <b>knappar/buttons</b>, <b>teensyboard</b> eller liknande för att koppla ihop joystick och knappar.  
 
 
 Du hittar mer info bland länkarna till höger.
