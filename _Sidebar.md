@@ -2,7 +2,6 @@
 
 + [Info om RPI](https://github.com/dite-bth/hackday/wiki/RPI)
 + [Resources](https://github.com/dite-bth/hackday/wiki/Resources)  
-
 > + test
 
 <b>hackday #2 - kommer snart!</b>
