@@ -14,4 +14,5 @@ För att kunna spela spel på en RPI krävs (förutom en RPI);
 Nedan hittar du resurser vad gäller att bygga en arkadmaskin:  
 
 <b>HowTo - bygga en arkadmaskin</b>
-+ [spelbloggen.se](http://spelbloggen.se/bygg-arkadspel/) ett projekt att bygga en arkadmaskin. Här finns ritningar att bygga efter.
++ [spelbloggen.se](http://spelbloggen.se/bygg-arkadspel/) ett projekt att bygga en arkadmaskin. Här finns ritningar att bygga efter. Alla pratar svenska.
++ [www.retrobuiltgames.com](http://www.retrobuiltgames.com/the-build-page/porta-pi-arcade-kit/) - Porta kir, table top. Ink videos.
