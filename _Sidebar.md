@@ -2,7 +2,7 @@
 
 + [Info om RPI](https://github.com/dite-bth/hackday/wiki/RPI)
 + [Bygga arkadmaskin](https://github.com/dite-bth/hackday/wiki/Bygga-arkadmaskin)  
-  [emulators](https://github.com/dite-bth/hackday/wiki/emulators)   
-  spel  
++ [emulators](https://github.com/dite-bth/hackday/wiki/emulators)   
++ spel  
 
 <b>hackday #2 - kommer snart!</b>
