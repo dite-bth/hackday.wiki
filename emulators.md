@@ -54,7 +54,7 @@ Download Link - http://sheasilverman.com/rpi/raspbian/m ... us-rpi.zip
 Chips has ported an optimised version of UAE4All. 
 Download Link - http://fdarcel.free.fr/uae4all-src-rc3. ... .2.tar.bz2
 
-**VICE - Commodore 64 **
+**VICE - Commodore 64**
 I have compiled and made available the C64 Binary from VICE (See SOURCE CODE - Compile Your Own Binaries below), because, lets be honest, who wants a Commodore PET Emulator? PLUS4 anyone? Anyone!? All criteria considered it is currently the best emulator for the system on the Raspberry Pi. 
 Link - viewtopic.php?f=78&t=69420
 
