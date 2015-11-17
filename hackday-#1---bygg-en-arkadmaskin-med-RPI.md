@@ -1,1 +1,1 @@
-# hackday #1 - bygg en arkadmaskin med RPI 2
+# hackday #1 - arkadmaskin med RPI 2
