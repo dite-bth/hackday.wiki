@@ -4,8 +4,8 @@ För att kunna spela spel på en RPI krävs (förutom en RPI);
 + en emulator, exempelvis för Commodore 64 eller Amiga, för att kunna spela spelen. Alternativt skapar/kodar man ett eget spel.
 + spel för en specifik emulator.
 + byggmaterial  
-> exempelvis mdf, osb, spånskivor eller annat material för väggarna. Färg, reglar, skruv, lim +  en massa annat.  
-> Se nedan bland resurserna.
+  > exempelvis mdf, osb, spånskivor eller annat material för väggarna. Färg, reglar, skruv, lim +  en massa annat.  
+  > Se nedan bland resurserna.
 + Ytterligare hårdvara i form av joystick, knappar/buttons, teensyboard eller liknande för att koppla ihop joystick och knappar.  
 
 
