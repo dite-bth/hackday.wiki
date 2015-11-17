@@ -4,6 +4,9 @@
 + [pimylifeup](http://pimylifeup.com/raspberry-pi-emulator/) - sätt upp emulator på RPI (ink video)
 + [lifehacker](http://lifehacker.com/how-to-turn-your-raspberry-pi-into-a-retro-game-console-498561192) - gör en retro konsol av RPI
 
+
+Nedan listas ett antal emulatorer för diverse plattorformar.
+Mer info finns på [raspberrypi.org/forums](https://www.raspberrypi.org/forums/viewtopic.php?t=54357)
 PRE COMPILED BINARIES - Ready to run Executables
 
 Fceux - Nintendo Famicom/NES 
