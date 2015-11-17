@@ -2,8 +2,8 @@
 
 + [Info om RPI](https://github.com/dite-bth/hackday/wiki/RPI)
 + [Resources](https://github.com/dite-bth/hackday/wiki/Resources)  
-> [emulators](https://github.com/dite-bth/hackday/wiki/emulators) 
-- byggmaterial  
-- spel  
+  [emulators](https://github.com/dite-bth/hackday/wiki/emulators) 
+  byggmaterial  
+  spel  
 
 <b>hackday #2 - kommer snart!</b>
