@@ -7,6 +7,10 @@ För mer info om de olika delarna samt tutorials för att komma igång finns i d
 
 
 
+
+
+***
+
 De som organiserar denna hackday är;
 + Tan Andersson - [t4nnnna](https://github.com/t4nnnna)
 + Oscar Stålstierna [github-user]
