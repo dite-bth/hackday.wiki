@@ -13,6 +13,7 @@ RPI på Github -> [RPI Github repo](https://github.com/raspberrypi)
 + [elinux.org](http://elinux.org/RPi_Tutorials) - wiki med guider, howto's etc för i princip allt som rör RPI. Allt från installation av Raspian till diverse projekt.
 + [pimylifeup](http://pimylifeup.com/) - Tutorials och HowTo's för att komma igång med RPI. Många olika guider för olika ändamål med RPI.
 + [rpi spy](http://www.raspberrypi-spy.co.uk/) - diverse, allt från hårdvara till howtos.
++ [the pi hut](http://thepihut.com/blogs/raspberry-pi-tutorials) - diverse, se ovan
 + [theraspberrypiguy](http://www.theraspberrypiguy.com/tutorials/) - diverse tutorials (video) med exempelvis WiFi, Minecraft server etc
 + [sparkfun](https://learn.sparkfun.com/tutorials/tags/raspberry-pi) - diverse komma igång tutorials samt projekt
 + [treehugger](http://www.treehugger.com/gadgets/raspberry-pi-youtube.html) - några tutorials, bl a hur man kommer igång med WiFi.
