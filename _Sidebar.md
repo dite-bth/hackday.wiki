@@ -3,4 +3,4 @@
 + [Info om RPI](https://github.com/dite-bth/hackday/wiki/RPI)
 + spelbloggen.se - bygg arkadspel
 
-<b>hackday #1 - kommer inom en snar framtid!</b>
+<b>hackday #2 - kommer snart!</b>
