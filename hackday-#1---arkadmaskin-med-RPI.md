@@ -9,8 +9,8 @@ Temat för hackday #1 är:
 
 **Tävling**  
 En tävling hålls, med två kategorier;  
-1 Speedrun _det lag som snabbast bygger en arkadmaskin vinner_  
-2 State of the art _det lag vars maskin är mest estetiskt tilltalande och innehåller flest kreativa lösningar vinner_  
+1) Speedrun _det lag som snabbast bygger en arkadmaskin vinner_  
+2) State of the art _det lag vars maskin är mest estetiskt tilltalande och innehåller flest kreativa lösningar vinner_  
 
 Pris?
 
