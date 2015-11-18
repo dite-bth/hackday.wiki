@@ -1,6 +1,12 @@
 hackday #1 genomförs 2015-12-11. Medverkande är studenter från årskurserna 1-3 på programmet Webbutveckling på campus Karlshamn vid [BTH](http://www.bth.se).
 
-Temat är _bygga en arkadmaskin med RaspberryPI_
+Temat är _bygga en arkadmaskin med RaspberryPI_  
+  
+En tävling hålls, med två kategorier;  
+1 Speedrun _det lag som snabbast bygger en arkadmaskin vinner_
+2 State of the art _det lag vars maskin är mest estetiskt tilltalande och innehåller flest kreativa lösningar vinner_  
+
+Pris?
 
 För mer info om de olika delarna samt tutorials för att komma igång finns i den här wikin. 
 
