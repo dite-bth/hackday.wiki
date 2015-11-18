@@ -6,7 +6,7 @@ För att kunna spela spel på en RPI krävs (förutom en RPI);
 + <b>byggmaterial</b>  
   exempelvis mdf, osb, spånskivor eller annat material för väggarna. Färg, reglar, skruv, lim +  en massa annat.  
   Se nedan bland resurserna.  
-[Här](http://spelbloggen.se/bygg-arkadspel/ritning/) finns en byggritning till att bygga en maskin (länkad från spelbloggen.se nedan, 151118).
+[Här finns en byggritning](http://spelbloggen.se/bygg-arkadspel/ritning/) till att bygga en maskin (länkad från spelbloggen.se nedan, 151118).
 + Ytterligare hårdvara i form av <b>joystick</b>, <b>knappar/buttons</b>, <b>teensyboard</b> eller liknande för att koppla ihop joystick och knappar.  
 
 
