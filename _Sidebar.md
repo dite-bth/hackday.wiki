@@ -1,4 +1,4 @@
-<b>[hackday #1](https://github.com/dite-bth/hackday/wiki/hackday-%231---arkadmaskin-med-RPI)</b>
+<b>[hackday #1](https://github.com/dite-bth/hackday/wiki/hackday-%231---arkadmaskin-med-RPI)</b> (info)
 
 + [RPI](https://github.com/dite-bth/hackday/wiki/RPI)
 + [Bygga arkadmaskin](https://github.com/dite-bth/hackday/wiki/Bygga-arkadmaskin)  
