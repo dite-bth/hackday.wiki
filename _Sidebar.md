@@ -1,6 +1,6 @@
 <b>[hackday #1](https://github.com/dite-bth/hackday/wiki/hackday-%231---arkadmaskin-med-RPI)</b>
 
-+ [Info om RPI](https://github.com/dite-bth/hackday/wiki/RPI)
++ [RPI](https://github.com/dite-bth/hackday/wiki/RPI)
 + [Bygga arkadmaskin](https://github.com/dite-bth/hackday/wiki/Bygga-arkadmaskin)  
 + [Emulatorer](https://github.com/dite-bth/hackday/wiki/Emulatorer)   
 + Spel  
