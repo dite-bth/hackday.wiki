@@ -2,7 +2,7 @@
 
 ![](http://www.londonscreenwritersfestival.com/assets/800px-Cat_using_computer-300x199.jpg)
 
-**Tema** 
+**Tema**  
 Temat för hackday #1 är:  
 `bygga en arkadmaskin med RaspberryPI`  
 
