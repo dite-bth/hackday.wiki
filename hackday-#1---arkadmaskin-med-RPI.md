@@ -1,6 +1,7 @@
 **hackday #1** genomförs 2015-12-11. Medverkande är studenter från årskurserna 1-3 på programmet Webbutveckling på campus Karlshamn vid [BTH](http://www.bth.se).
 
-**Temat** är  
+**Tema** 
+Temat för hackday #1 är:  
 `bygga en arkadmaskin med RaspberryPI`  
 
 
