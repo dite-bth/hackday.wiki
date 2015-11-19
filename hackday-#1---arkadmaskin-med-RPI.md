@@ -31,7 +31,7 @@ De som organiserar denna hackday är;
 + Mattias Schertell - [mattische](https://github.com/mattische)
 + Andreas Lindvall [github-user]
 + Göran Kempe [github-user]
-+ Maria Johnsson [misaoo](https://github.com/misaoo)
++ Maria Johnsson [Misaoo](https://github.com/misaoo)
 + Silvio Ocasic
 + Kevin Tatou - [Kevin Tatou](https://github.com/kevintatou)
 
