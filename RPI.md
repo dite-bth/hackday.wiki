@@ -36,13 +36,11 @@ För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. 
 
       `network={`  
       `ssid="eduroam"`  
-      `key_mgmt=WPA-EAP`  
-      `pairwise=CCMP`  
-      `group=CCMP TKIP`  
+      `key_mgmt=WPA-EAP`
+      `auth_alg=OPEN`    
       `eap=PEAP`  
       `ca_cert="/etc/ssl/certs/AddTrust-External-CA-Root.cer"`  
       `identity="ditt användarnamn"`  
-      `subject_match="radius.bth.se"`  
       `phase2="auth=MSCHAPV2"`  
       `password="ditt lösenord"`  
       `}`
