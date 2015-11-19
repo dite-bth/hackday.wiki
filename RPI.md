@@ -30,7 +30,7 @@ För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. 
 
 4. Skriv följande i filen
 
-   `network={
+   `network={\n
     ssid="eduroam"
     key_mgmt=WPA-EAP
     pairwise=CCMP
