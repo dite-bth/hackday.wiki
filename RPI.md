@@ -29,3 +29,16 @@ För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. 
     `sudo vi /etc/wpa_supplicant/wpa_supplicant.conf`
 
 4. Skriv följande i filen
+
+   `network={
+    ssid="eduroam"
+    key_mgmt=WPA-EAP
+    pairwise=CCMP
+    group=CCMP TKIP
+    eap=PEAP
+    ca_cert="${HOME}/.cat_installer/ca.pem"
+    identity="${USER_NAME}"
+    subject_match="radius.bth.se"
+    phase2="auth=MSCHAPV2"
+    password="${PASSWORD}"
+  }`
