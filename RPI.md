@@ -1,7 +1,6 @@
 Denna sida samlar länkar med info om Raspberry PI (RPI).
 
-Projektets hemsida:<br>
-https://www.raspberrypi.org/
+Officiell webbplats: https://www.raspberrypi.org/
 <br>
 Där finns all information om RPI, bl a tutorials samt olika projekt man kan göra. Där finns även de images som behövs för att installera ett OS på din RPI.
 
@@ -9,7 +8,9 @@ Där finns all information om RPI, bl a tutorials samt olika projekt man kan gö
 RPI på Github -> [RPI Github repo](https://github.com/raspberrypi)
 
 
-Nedan är några resurser för att komma igång med RPI. Allt från installation av systemet, till guider för att få igång sin WiFi-dongel till ett speciellt projekt.  
+## Resurser för att komma igång
+Nedan är några resurser för att komma igång med RPI. Allt från installation av systemet, till guider för att få igång sin WiFi-dongel.
+### Användbara länkar  
 + [elinux.org](http://elinux.org/RPi_Tutorials) - wiki med guider, howto's etc för i princip allt som rör RPI. Allt från installation av Raspian till diverse projekt.
 + [pimylifeup](http://pimylifeup.com/) - Tutorials och HowTo's för att komma igång med RPI. Många olika guider för olika ändamål med RPI.
 + [rpi spy](http://www.raspberrypi-spy.co.uk/) - diverse, allt från hårdvara till howtos.
@@ -18,3 +19,4 @@ Nedan är några resurser för att komma igång med RPI. Allt från installation
 + [sparkfun](https://learn.sparkfun.com/tutorials/tags/raspberry-pi) - diverse komma igång tutorials samt projekt
 + [treehugger](http://www.treehugger.com/gadgets/raspberry-pi-youtube.html) - några tutorials, bl a hur man kommer igång med WiFi.
 + [Learning Raspberry PI - Packt Pub](https://www.packtpub.com/hardware-and-creative/learning-raspberry-pi?utm_source=Sentori&utm_medium=Email&utm_campaign=DotD+18th+November+2015) - en bok för att komma igång.
+### Koppla upp sig mot eduroam med WiFi
