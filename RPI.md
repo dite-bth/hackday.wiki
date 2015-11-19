@@ -26,7 +26,7 @@ För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. 
 2. Ta reda på namnet på ditt nätverkskort (dongel). Vanligen: wlan0
 3. Ladda ner certifikatet för att få ansluta till BTHs nätverk och spara det på lämplig plats.
 
-    `sudo wget -O /etc/ssl/certs/AddTrust-External-CA-Root.cer http://https://github.com/dite-bth/hackday/resources/AddTrust-External-CA-Root.cer`
+    `sudo wget -O /etc/ssl/certs/AddTrust-External-CA-Root.cer http://https://raw.githubusercontent.com/dite-bth/hackday/master/resources/AddTrust-External-CA-Root.cer`
 
 4. Redigera filen /etc/wpa_supplicant/wpa_supplicant.conf med en texteditor (exemplet nedan använder vim). Tänk på att du måste göra detta med "super user"-rättigheter (sudo)
 
