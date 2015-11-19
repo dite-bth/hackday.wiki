@@ -18,6 +18,7 @@ Nedan är några resurser för att komma igång med RPI. Allt från installation
 + [sparkfun](https://learn.sparkfun.com/tutorials/tags/raspberry-pi) - diverse komma igång tutorials samt projekt
 + [treehugger](http://www.treehugger.com/gadgets/raspberry-pi-youtube.html) - några tutorials, bl a hur man kommer igång med WiFi.
 + [Learning Raspberry PI - Packt Pub](https://www.packtpub.com/hardware-and-creative/learning-raspberry-pi?utm_source=Sentori&utm_medium=Email&utm_campaign=DotD+18th+November+2015) - en bok för att komma igång.
+
 ### Ansluta till eduroam med WiFi
 För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. Följande guide gäller uppkoppling mot eduroam på BTH (Blekinge tekniska högskola).
 1. Se till att din WiFi dongel fungerar med drivrutin etc.
