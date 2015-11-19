@@ -1,12 +1,11 @@
 Denna sida samlar länkar med info om Raspberry PI (RPI).
 
-Officiell webbplats: https://www.raspberrypi.org/
+**Officiell webbplats:** https://www.raspberrypi.org/
 <br>
 Där finns all information om RPI, bl a tutorials samt olika projekt man kan göra. Där finns även de images som behövs för att installera ett OS på din RPI.
 
 <br>
 RPI på Github -> [RPI Github repo](https://github.com/raspberrypi)
-
 
 ## Resurser för att komma igång
 Nedan är några resurser för att komma igång med RPI. Allt från installation av systemet, till guider för att få igång sin WiFi-dongel.
@@ -19,4 +18,9 @@ Nedan är några resurser för att komma igång med RPI. Allt från installation
 + [sparkfun](https://learn.sparkfun.com/tutorials/tags/raspberry-pi) - diverse komma igång tutorials samt projekt
 + [treehugger](http://www.treehugger.com/gadgets/raspberry-pi-youtube.html) - några tutorials, bl a hur man kommer igång med WiFi.
 + [Learning Raspberry PI - Packt Pub](https://www.packtpub.com/hardware-and-creative/learning-raspberry-pi?utm_source=Sentori&utm_medium=Email&utm_campaign=DotD+18th+November+2015) - en bok för att komma igång.
-### Koppla upp sig mot eduroam med WiFi
+### Ansluta till eduroam med WiFi
+För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. Följande guide gäller uppkoppling mot eduroam på BTH (Blekinge tekniska högskola).
+1. Se till att din WiFi dongel fungerar med drivrutin etc.
+2. Ta reda på namnet på ditt nätverkskort (dongel). Vanligen: wlan0
+3. Redigera filen /etc/wpa_supplicant/wpa_supplicant.conf med en texteditor (exemplet nedan använder vim). Tänk på att du måste göra detta med "super user"-rättigheter (sudo)
+    sudo vi /etc/wpa_supplicant/wpa_supplicant.conf
