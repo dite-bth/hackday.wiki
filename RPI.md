@@ -24,7 +24,11 @@ För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. 
 
 1. Se till att din WiFi dongel fungerar med drivrutin etc.
 2. Ta reda på namnet på ditt nätverkskort (dongel). Vanligen: wlan0
-3. Redigera filen /etc/wpa_supplicant/wpa_supplicant.conf med en texteditor (exemplet nedan använder vim). Tänk på att du måste göra detta med "super user"-rättigheter (sudo)
+3. Ladda ner certifikatet för att få ansluta till BTHs nätverk och spara det på lämplig plats.
+
+    `sudo wget -O /etc/ssl/certs/AddTrust-External-CA-Root.cer http://www.bth.se/gits/gits.nsf/bilagor/AddTrust-External-CA-Root_cer/$file/AddTrust-External-CA-Root.cer'
+
+4. Redigera filen /etc/wpa_supplicant/wpa_supplicant.conf med en texteditor (exemplet nedan använder vim). Tänk på att du måste göra detta med "super user"-rättigheter (sudo)
 
     `sudo vi /etc/wpa_supplicant/wpa_supplicant.conf`
 
@@ -36,9 +40,9 @@ För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. 
       `pairwise=CCMP`  
       `group=CCMP TKIP`  
       `eap=PEAP`  
-      `ca_cert="${HOME}/.cat_installer/ca.pem"`  
-      `identity="${USER_NAME}"`  
+      `ca_cert="/etc/ssl/certs/AddTrust-External-CA-Root.cer"`  
+      `identity="ditt användarnamn"`  
       `subject_match="radius.bth.se"`  
       `phase2="auth=MSCHAPV2"`  
-      `password="${PASSWORD}"`  
+      `password="ditt lösenord"`  
       `}`
