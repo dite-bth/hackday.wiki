@@ -30,8 +30,7 @@ För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. 
 
 4. Skriv följande i filen
 
-     `
-      network={
+     `network={  
       ssid="eduroam"
       key_mgmt=WPA-EAP
       pairwise=CCMP
@@ -42,5 +41,4 @@ För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. 
       subject_match="radius.bth.se"
       phase2="auth=MSCHAPV2"
       password="${PASSWORD}"
-      }
-      `
+      }`
