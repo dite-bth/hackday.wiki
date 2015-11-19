@@ -49,9 +49,9 @@ För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. 
 
 5. Redigera filen /etc/networks/interfaces och skriv in följande i filen (om det inte redan står).
 
-    `auto wlan0`
-    `allow-hotplug wlan0`
-    `iface wlan0 inet manual`
+    `auto wlan0`  
+    `allow-hotplug wlan0`  
+    `iface wlan0 inet manual`  
     `wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf`
 
 6. Boota om din RPi för att kolla så att allt funkar. Med kommandot ifconfig kan du kolla om ditt nätverkskort har fått en IP-adress av DHCP-servern. Leta efter "wlan0" i outputen.
