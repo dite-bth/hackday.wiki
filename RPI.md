@@ -25,4 +25,7 @@ För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. 
 1. Se till att din WiFi dongel fungerar med drivrutin etc.
 2. Ta reda på namnet på ditt nätverkskort (dongel). Vanligen: wlan0
 3. Redigera filen /etc/wpa_supplicant/wpa_supplicant.conf med en texteditor (exemplet nedan använder vim). Tänk på att du måste göra detta med "super user"-rättigheter (sudo)
+
     sudo vi /etc/wpa_supplicant/wpa_supplicant.conf
+
+4. Skriv följande i filen
