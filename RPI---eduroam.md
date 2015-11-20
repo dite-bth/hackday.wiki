@@ -1,1 +1,36 @@
-a
+### Ansluta till eduroam med WiFi
+För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. Följande guide gäller uppkoppling mot eduroam på BTH (Blekinge tekniska högskola).
+
+1. Se till att din WiFi dongel fungerar med drivrutin etc.
+2. Ta reda på namnet på ditt nätverkskort (dongel). Vanligen: wlan0
+3. Ladda ner certifikatet för att få ansluta till BTHs nätverk och spara det på lämplig plats.
+
+    `sudo wget -O /etc/ssl/certs/AddTrust-External-CA-Root.cer https://raw.githubusercontent.com/dite-bth/hackday/master/resources/AddTrust-External-CA-Root.cer`
+
+4. Redigera filen /etc/wpa_supplicant/wpa_supplicant.conf med en texteditor (exemplet nedan använder vim). Tänk på att du måste göra detta med "super user"-rättigheter (sudo)
+
+    `sudo vi /etc/wpa_supplicant/wpa_supplicant.conf`
+
+4. Skriv följande i filen
+
+      `network={`  
+      `ssid="eduroam"`  
+      `key_mgmt=WPA-EAP`  
+      `auth_alg=OPEN`    
+      `eap=PEAP`  
+      `ca_cert="/etc/ssl/certs/AddTrust-External-CA-Root.cer"`  
+      `identity="ditt användarnamn"`  
+      `phase2="auth=MSCHAPV2"`  
+      `password="ditt lösenord"`  
+      `}`
+
+5. Redigera filen /etc/networks/interfaces och skriv in följande i filen (om det inte redan står).
+
+    `auto wlan0`  
+    `allow-hotplug wlan0`  
+    `iface wlan0 inet manual`  
+    `wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf`
+
+6. Boota om din RPi för att kolla så att allt funkar. Med kommandot ifconfig kan du kolla om ditt nätverkskort har fått en IP-adress av DHCP-servern. Leta efter "wlan0" (eller vad ditt nätverkskort heter) i outputen.
+
+    `sudo ifconfig`
