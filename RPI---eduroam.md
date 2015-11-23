@@ -7,9 +7,11 @@ För att ansluta till eduroam via WiFi från din RPi krävs lite konfiguration. 
 
     `sudo wget -O /etc/ssl/certs/AddTrust-External-CA-Root.cer https://raw.githubusercontent.com/dite-bth/hackday/master/resources/AddTrust-External-CA-Root.cer`
 
-4. Redigera filen /etc/wpa_supplicant/wpa_supplicant.conf med en texteditor (exemplet nedan använder vim). Tänk på att du måste göra detta med "super user"-rättigheter (sudo)
+4. Redigera filen /etc/wpa_supplicant/wpa_supplicant.conf med en texteditor (exemplen nedan använder vim och nano). Tänk på att du måste göra detta med "super user"-rättigheter (sudo)
 
-    `sudo vi /etc/wpa_supplicant/wpa_supplicant.conf`
+    `sudo vi /etc/wpa_supplicant/wpa_supplicant.conf`  
+     eller  
+    `sudo nano /etc/wpa_supplicant/wpa_supplicant.con`
 
 4. Skriv följande i filen
 
