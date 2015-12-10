@@ -4,19 +4,19 @@ Start ca kl.09:30 i Donau med två korta föredrag; Johan Nordgren om arkadmaski
 Mellan kl. 10:00 och 16:00 byggs arkadmaskiner i modellverkstaden.  
 Strax efter kl.16:00 bedöms varje teams bygge av jury, i samband med tävlingen (se nedan).  
 <br>
-Följande material finns på plats för lagen att använda;  
-+ RPi 2 (ink strömadapter, HDMI-DVI, MicroSDHC)
-+ Pi wedge med ett breadboard, lödkolvar och material till detta
-+ diverse arkadknappar och joysticks
-+ byggmaterial (osb-skivor, reglar, skruv etc) och de verktyg som krävs till det
-+ färg och sprayfärg (för att måla arkadmaskinen)
-
 
 ![](http://www.londonscreenwritersfestival.com/assets/800px-Cat_using_computer-300x199.jpg)
 
 **Tema**  
 Temat för hackday #1 är:  
 `bygga en arkadmaskin med RaspberryPI`  
+  
+Följande material finns på plats för lagen att använda;  
++ RPi 2 (ink strömadapter, HDMI-DVI, MicroSDHC)
++ Pi wedge med ett breadboard, lödkolvar och material till detta
++ diverse arkadknappar och joysticks
++ byggmaterial (osb-skivor, reglar, skruv etc) och de verktyg som krävs till det
++ färg och sprayfärg (för att måla arkadmaskinen)
 
 
 **Tävling**  
