@@ -30,7 +30,16 @@ Johan Nordgren, Peter Ekdahl samt Max Björverud
 <br>
 <br>
 För mer info om de olika delarna samt tutorials för att komma igång finns i den här wikin. 
+<br>
 
+**Schedule**  
++ 09:00 vi möts på Gourmet Grön för Luciafirande.  
++ ca 09:30 (direkt efter Lucia) föredrag av Max och Johan i Donau.  
+Lagindelning sker direkt efter föredragen.  
++ 10:00 BYGG ARKADMASKIN!!! i modellverkstaden.  
++ ca 12:30 lunch. Deltagare bjuds på grillat av Silvio.  
++ 16:00 juryn bedömer byggena och meddelar vinnare.
++ resten av tiden; speedrun samt ev fortsatt byggande.  
 
 
 
