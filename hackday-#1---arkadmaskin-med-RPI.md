@@ -29,8 +29,7 @@ Juryn består av:
 Johan Nordgren, Peter Ekdahl samt Max Björverud  
 <br>
 <br>
-För mer info om de olika delarna samt tutorials för att komma igång finns i den här wikin. 
-<br>
+
 
 **Schedule**  
 + 09:00 vi möts på Gourmet Grön för Luciafirande.  
