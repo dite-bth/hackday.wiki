@@ -4,6 +4,9 @@ Vi startar med Luciafirande på Gourmet Grön kl 09:00 för att ca kl.09:30 fort
 Mellan kl. 10:00 och 16:00 byggs arkadmaskiner i modellverkstaden.  
 Strax efter kl.16:00 bedöms varje teams bygge av jury, i samband med tävlingen (se nedan).  
 <br>
+<br>
+Eventet finns på <a href="https://www.facebook.com/events/1659685997637778/">Facebook</a>.
+<br>
 
 ![](http://www.londonscreenwritersfestival.com/assets/800px-Cat_using_computer-300x199.jpg)
 
@@ -60,3 +63,4 @@ De som organiserar denna hackday är;
 Övriga medverkande
 + Johan Nordgren - IT-chef, BTH
 + [Max Björverud](http://maxbjorverud.se/)
++ Peter Ekdahl, prefekt DITE
