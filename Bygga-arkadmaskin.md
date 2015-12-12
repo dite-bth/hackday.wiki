@@ -22,3 +22,4 @@ Nedan hittar du resurser vad gäller att bygga en arkadmaskin:
 + [makeuseof](http://www.makeuseof.com/tag/7-fantastic-retropie-game-stations-can-build-weekend/) - olika applikationer
 + [www.hwhardsoft.de](http://www.hwhardsoft.de/english/projects/raspberry-pi-mini-cab/) - bygg en mini arcade
 + [www.iliketomakestuff.com](http://www.iliketomakestuff.com/raspberry-pi-arcade-part-1/) - ytterligare en guide till en mindre maskin
++ [www.slagcoin.com](http://www.slagcoin.com/joystick.html) - Bra sida för mått på spakar och mellan knappar och så.
