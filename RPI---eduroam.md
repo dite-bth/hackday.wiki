@@ -46,6 +46,6 @@ Kör sedan;
 testa sedan t ex genom att pinga;  
 `$ ping -c3 www.google.com` 
 
-6. Boota om din RPi för att kolla så att allt funkar. Med kommandot ifconfig kan du kolla om ditt nätverkskort har fått en IP-adress av DHCP-servern. Leta efter "wlan0" (eller vad ditt nätverkskort heter) i outputen.
+Till sist - boota om din RPi för att kolla så att allt funkar. Med kommandot ifconfig kan du kolla om ditt nätverkskort har fått en IP-adress av DHCP-servern. Leta efter "wlan0" (eller vad ditt nätverkskort heter) i outputen.
 
     `sudo ifconfig`
