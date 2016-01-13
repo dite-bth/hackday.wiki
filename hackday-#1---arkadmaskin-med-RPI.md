@@ -1,5 +1,8 @@
 **hackday #1**  
-Eventet genomförs 2015-12-11. Medverkande är studenter från årskurserna 1-3 på programmet Webbutveckling på campus Karlshamn vid [BTH](http://www.bth.se).  
+Eventet genomförs vid två tillfällen; 2015-12-11 och 2016-01-15. Medverkande är studenter från årskurserna 1-3 på programmet Webbutveckling på campus Karlshamn vid [BTH](http://www.bth.se).  
+
+## Första tillfället
+
 Vi startar med Luciafirande på Gourmet Grön kl 09:00 för att ca kl.09:30 fortsätta i Donau med två korta föredrag; Johan Nordgren om arkadmaskinens historia samt uppvisning av en 'riktig' arkadmaskin. Max Björverud presenterar vad som är möjligt (och inte möjligt) med en RPi.  
 Mellan kl. 10:00 och 16:00 byggs arkadmaskiner i modellverkstaden.  
 Strax efter kl.16:00 bedöms varje teams bygge av jury, i samband med tävlingen (se nedan).  
@@ -44,7 +47,10 @@ Lagindelning sker direkt efter föredragen.
 + resten av tiden; speedrun samt ev fortsatt byggande.  
 
 
-
+## Andra tillfället
++ Samling i modellverkstaden kl 10:00
++ KODA!
++ vi slutar senast kl. 18:00
 
 
 ***
