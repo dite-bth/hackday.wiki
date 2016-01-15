@@ -11,7 +11,7 @@ I guiden ovan, så finns en länk till ett GitHub repo från vilket vi behöver 
 Github-repot är: 
 [adafruit-retrogame](https://github.com/adafruit/Adafruit-Retrogame) 
 
-Klona repot (ladda ner som zip) till en vanlig dator och sen lägg över de filer som behövs till ett USB.  
++ Klona repot (ladda ner som zip) till en vanlig dator och sen lägg över de filer som behövs till ett USB.  
 Det är nu det roliga börjar - du behöver mappa dina joysticks och knappar enligt instruktionerna som finns på länken ovan (retro-gaming-with-rpi-buttons). 
 
 + Filerna behöver läggas på din RPI, om du inte lagt dem där från början behöver du flytta över dem med ett USB-minne eller på annat sätt.  
