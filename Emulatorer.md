@@ -1,3 +1,6 @@
+Rekommenderat är att använda sig av RetroPie (se nedan).
+
+
 Några guider för installation av emulatorer:  
 + [RetroPie](http://blog.petrockblock.com/) - emulator för gamla spel på RPI
 + [RetroPie Github](https://github.com/retropie/RetroPie-Setup) - RetroPie på Github. Här finns emulatorn samt instruktioner för installation
