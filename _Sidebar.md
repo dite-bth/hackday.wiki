@@ -2,6 +2,7 @@
 
 + [RPI](https://github.com/dite-bth/hackday/wiki/RPI)  
   + [RPI och eduroam](https://github.com/dite-bth/hackday/wiki/RPI---eduroam)
+  + [RetroPie+GPIO](https://github.com/dite-bth/hackday/wiki/RPI-RetroPie-GPIO)
 + [Bygga arkadmaskin](https://github.com/dite-bth/hackday/wiki/Bygga-arkadmaskin)  
 + [Emulatorer](https://github.com/dite-bth/hackday/wiki/Emulatorer)   
 + [Spel](https://github.com/dite-bth/hackday/wiki/Spel)  
