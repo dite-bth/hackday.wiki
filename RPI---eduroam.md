@@ -58,11 +58,11 @@ RU7HjJekMXKcz9wKqg==
     `iface wlan0 inet manual`  
     `wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf`  
 
-Kör sedan;  
-`$ sudo ifdown wlan0 && ifup wlan0`  
-testa sedan t ex genom att pinga;  
-`$ ping -c3 www.google.com` 
+6. Aktivera konfigurationen och testa om det funkar  
+    `$ sudo ifdown wlan0 && ifup wlan0`  
+    testa sedan t ex genom att pinga;  
+    `$ ping -c3 www.google.com` 
 
-Till sist - boota om din RPi för att kolla så att allt funkar. Med kommandot ifconfig kan du kolla om ditt nätverkskort har fått en IP-adress. Leta efter "wlan0" (eller vad ditt nätverkskort heter) i outputen.
+    Till sist - boota om din RPi för att kolla så att allt funkar. Med kommandot ifconfig kan du kolla om ditt nätverkskort har fått en IP-adress. Leta efter "wlan0" (eller vad ditt nätverkskort heter) i outputen.
 
     `ifconfig`
