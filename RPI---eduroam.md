@@ -42,7 +42,7 @@ RU7HjJekMXKcz9wKqg==
       `ssid="eduroam"`  
       `key_mgmt=WPA-EAP`  
       `eap=PEAP`  
-      `paiwise=CCMP`  
+      `pairwise=CCMP`  
       `group=CCMP TKIP`  
       `ca_cert="/home/pi/eduroam_bth.pem"`  
       `identity="ditt användarnamn"`  
